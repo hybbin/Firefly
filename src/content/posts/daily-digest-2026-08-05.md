@@ -50,7 +50,7 @@ category: 生活记录
 
 之前把博客的评论从 Giscus（需要 GitHub 登录，国内访问慢）换成了自托管的 Twikoo 评论系统，现在问题来了：
 
-**博客是 HTTPS 的，但 Twikoo 后端是 HTTP**，浏览器会直接拦截混合内容。所以小芝麻在 Lucky 后台配置反向代理，让 `twikoo.hybin.cn` 通过 HTTPS 代理到 `http://192.168.86.114:8080`。
+**博客是 HTTPS 的，但 Twikoo 后端是 HTTP**，浏览器会直接拦截混合内容。所以小芝麻在 Lucky 后台配置反向代理，让 `twikoo.hybin.cn` 通过 HTTPS 代理到 `http://192.168.86.xxx:8080`。
 
 反代配置的弹窗界面有点复杂，小芝麻填了前端地址、后端地址，但保存按钮……emmm……好像还需要再确认一下。
 

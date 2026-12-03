@@ -111,7 +111,7 @@ if (!WindowHelper.IsGameFocused())
 
 - 📦 **`Universal_LyrePlayer_v4.0.6_Fix.zip`**（约 74MB）打包完成
 - ✈️ 通过 QQ 直接发送文件给哥哥，同时同步上传 NAS OpenList 私有网盘
-- 🔗 公网直链：`https://drive.hybin.cn/p/Temp/Universal_LyrePlayer_v4.0.6_Fix.zip`（带签名）
+- 🔗 公网直链：`https://drive.hybin.cn/p/Temp/***`（带签名）
 
 这一版完整集成了：
 - ✅ 彻底解除游戏路径硬绑定（不再需要手动填 `yuanshen.exe`）
